@@ -5,35 +5,35 @@ description = "Shared Django stack for the django:5.2-3.13-3.0 base image"
 requires-python = ">=3.13"
 dependencies = [
     # Python libraries
-    "Pillow==12.1.0",
-    "psycopg[binary,pool]==3.3.2",
+    "Pillow==13.0.0",
+    "psycopg[binary,pool]==3.3.9",
     "psycopg-pool==3.3.1",           # pinned to keep the projects in step
-    "requests==2.32.5",
-    "python-dotenv==1.2.1",
-    "python-json-logger==4.0.0",
+    "requests==2.34.2",
+    "python-dotenv==1.2.4",
+    "python-json-logger==4.2.0",
     "Unidecode==1.4.0",
-    "redis==7.1.1",                  # redis-py 8 defaults to RESP3, which Redis 5 cannot answer
+    "redis==7.4.1",                  # redis-py 8 defaults to RESP3, which Redis 5 cannot answer
 
     # Django libraries
-    "Django==5.2.11",
-    "django-crispy-forms==2.5",
-    "crispy-bootstrap5==2025.6",
-    "django-filter==25.2",
-    "django-safedelete==1.4.1",
-    "django-q2==1.9.0",
+    "Django==5.2.20",
+    "django-crispy-forms==2.7",
+    "crispy-bootstrap5==2026.9",
+    "django-filter==26.2",
+    "django-safedelete==1.5.0",
+    "django-q2==1.11.1",
     "django-simple-history",         # fork, see [tool.uv.sources]
-    "whitenoise==6.11.0",
+    "whitenoise==6.12.0",
 
     # ASGI and realtime
     "channels[daphne]==4.3.2",
     "channels-redis==4.3.0",
-    "twisted[tls,http2]==26.4.0",
-    "django-eventstream==5.3.3",
+    "twisted[tls,http2]==26.10.0",
+    "django-eventstream==5.3.4",
 
     # Django Ninja
-    "django-ninja==1.6.2",
-    "django-ninja-extra==0.31.4",
-    "django-ninja-jwt==5.4.4",
+    "django-ninja==1.8.0",
+    "django-ninja-extra==0.31.7",
+    "django-ninja-jwt==5.4.5",
 ]
 
 [build-system]
@@ -45,7 +45,7 @@ bypass-selection = true
 
 [tool.uv]
 package = false
-required-version = ">=0.12.8"
+required-version = ">=0.13.13"
 
 [tool.uv.sources]
 django-simple-history = { git = "https://github.com/ludensproductions/django-simple-history", rev = "7032557eb23e2c5385e3f4d9ec82dff486c0be5d" }
