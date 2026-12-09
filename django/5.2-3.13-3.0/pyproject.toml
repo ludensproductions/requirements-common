@@ -31,7 +31,9 @@ dependencies = [
     "django-eventstream==5.3.4",
 
     # Django Ninja
-    "django-ninja==1.8.0",
+    # Pinned to 1.7.3: django-ninja 1.8.0 breaks /openapi.json with django-ninja-extra 0.31.7
+    # (https://github.com/eadwinCode/django-ninja-extra/issues/398). Raise it once that is fixed.
+    "django-ninja==1.7.3",
     "django-ninja-extra==0.31.7",
     "django-ninja-jwt==5.4.5",
 ]
