@@ -1,0 +1,40 @@
+# NOTE: the Docker image (issirmax/django:5.2-3.13-3.0) does NOT use this file.
+# The image is built with uv from pyproject.toml + uv.lock (this same folder).
+#
+# This is the LAST requirements .txt: these .txt files are no longer maintained.
+# It exists only to fix old vulnerabilities in projects that still install with pip
+# (requirements.txt -> "-r <raw url of this file>"). New work uses the Docker image.
+# It lists only the direct dependencies of pyproject.toml; sub-dependencies are not
+# pinned here (uv.lock has the exact set).
+
+# Python libraries
+Pillow==13.0.0
+psycopg[binary,pool]==3.3.9
+psycopg-pool==3.3.1
+requests==2.34.2
+python-dotenv==1.2.4
+python-json-logger==4.2.0
+Unidecode==1.4.0
+redis==7.4.1  # redis-py 8 defaults to RESP3, which Redis 5 cannot answer
+
+# Django libraries
+Django==5.2.20
+django-crispy-forms==2.7
+crispy-bootstrap5==2026.9
+django-filter==26.2
+django-safedelete==1.5.0
+django-q2==1.11.1
+django-simple-history @ git+https://github.com/ludensproductions/django-simple-history@7032557eb23e2c5385e3f4d9ec82dff486c0be5d  # fork, see [tool.uv.sources]
+whitenoise==6.12.0
+
+# ASGI and realtime
+channels[daphne]==4.3.2
+channels-redis==4.3.0
+twisted[tls,http2]==26.10.0
+django-eventstream==5.3.4
+
+# Django Ninja
+# Pinned to 1.7.3: django-ninja 1.8.0 breaks /openapi.json with django-ninja-extra 0.31.7
+django-ninja==1.7.3
+django-ninja-extra==0.31.7
+django-ninja-jwt==5.4.5
