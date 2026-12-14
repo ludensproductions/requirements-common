@@ -1,13 +1,13 @@
 # Python libraries
 zipp==3.23.0
 pdfkit==1.0.0
-Pillow==12.1.0
+Pillow==13.0.0
 psycopg==3.3.2
 psycopg-binary==3.3.2
 psycopg-pool==3.3.0
-requests==2.32.5
+requests==2.33.0
 pytz==2025.2
-python-dotenv==1.2.1
+python-dotenv==1.2.2
 python-json-logger==4.0.0
 Unidecode==1.4.0
 redis==7.1.1
@@ -15,7 +15,7 @@ pandas==3.0.0
 gunicorn==25.0.3
 
 # Django libraries
-Django==5.2.11
+Django==5.2.20
 django-sslserver==0.22
 django-crispy-forms==2.5
 crispy-bootstrap5==2025.6
@@ -31,4 +31,4 @@ django-ninja-extra==0.31.4
 django-ninja-jwt==5.4.4
 
 # Django REST framework
-djangorestframework==3.16.1
+djangorestframework==3.18.2
