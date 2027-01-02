@@ -8,7 +8,7 @@
 # pinned here (uv.lock has the exact set).
 
 # Python libraries
-Pillow==13.0.0
+Pillow==13.1.0
 psycopg[binary,pool]==3.3.9
 psycopg-pool==3.3.1
 requests==2.34.2
